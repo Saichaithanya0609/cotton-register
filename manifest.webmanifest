@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Cotton Register",
+  "short_name": "Cotton Register",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f0f5ef",
+  "theme_color": "#17643d",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
